@@ -1,0 +1,1 @@
+{"name":"working-hours-webapp","version":"1.0.0","description":"Express web app available only during working hours (Mon-Fri, 09:00-17:00).","main":"server.js","scripts":{"start":"node server.js","dev":"npx nodemon --quiet server.js"},"keywords":["express","ejs","middleware","working-hours"],"license":"MIT","dependencies":{"ejs":"^3.1.10","express":"^4.21.2"}}
